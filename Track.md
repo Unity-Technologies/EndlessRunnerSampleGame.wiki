@@ -15,7 +15,7 @@ Finally it got a list of Obstacles position. Clicking "Add Obstacle" add a new l
 
 # ThemeData and Zones
 
-The ThemeData (see [the page on how to create a theme](https://github.com/Unity-Technologies/TrashDash/wiki/How-to-create-a-Theme) for more information on Theme Data and what it does) define multiple list of TrackSegement called "Zones"
+The ThemeData (see [the page on how to create a theme](How-to-create-a-Theme) for more information on Theme Data and what it does) define multiple list of TrackSegement called "Zones"
 
 The `TrackManager` that handle spawning the `TrackSegment` will start with the first "Zone". Taking one track segment from that list randomly and adding it to the track. It will continue until it reach the "Length" of the zone (define per zone in the `ThemeData`). It will then go to the next zone and continue until reaching the last zone. At that point, it will loop back to the first zone etc.
 
