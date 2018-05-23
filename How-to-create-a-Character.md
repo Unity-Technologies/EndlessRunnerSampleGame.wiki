@@ -1,4 +1,4 @@
-Themes being asset bundles, please have a look at the [Asset Bundles](https://github.com/Unity-Technologies/TrashDash/wiki/Asset-Bundles) page first.
+Themes being asset bundles, please have a look at the [Asset Bundles](Asset-Bundles) page first.
 
 # Adding a new Character
 
