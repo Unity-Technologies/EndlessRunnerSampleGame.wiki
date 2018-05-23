@@ -19,7 +19,7 @@ So for Ads to work, you either need to:
 
 OR
 
-- Got to the Ads dashboard and create two new ads placement called `reviveVideo` and `missionVideo` ([more information on Ads Placement here](https://unityads.unity3d.com/help/monetization/placements))
+- Got to the Ads dashboard and create two new ads placement called `reviveVideo` and `missionVideo`
 
 # IAP
 
