@@ -6,7 +6,7 @@ We can use the characters in `Bundles/Characters` as a reference.
 
 We start by creating our character as we would normally: a skinned mesh with an animator (see the default one in `Animation/Animators/CharacterAnimation` for the parameters and how they are used. Another possibilities is to copy this one and replace the animation clip in each state)
 
-_Note that our characters have all their accessories already part of the mesh as sub object so we can enable/disable them according to which one is equipped. This make it easier to handle but also require all characters to have their own version of each accessories, even if one could be shared amongst player_
+_Note that our characters have all their accessories already part of the mesh as sub object so we can enable/disable them according to which one is equipped. This make it easier to handle but also require all characters to have their own version of each accessories, even if one could be shared amongst characters_
 
 Once the animations set up, We add a `Character` script to that GameObject
 
