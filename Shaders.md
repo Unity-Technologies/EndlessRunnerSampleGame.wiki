@@ -17,5 +17,5 @@ They both create the "horizon curve" effect the game use to hide the track segme
 
 They simply move all vertex on the clip space y vector depending on the distance to the camera.
 
-Curved rotation also make the object spin on it's origin along its local Y axis (see [Optimizations](https://github.com/Unity-Technologies/TrashDash/wiki/Optimizations) for why is this)
+Curved rotation also make the object spin on it's origin along its local Y axis (see [Optimizations](Optimizations) for why is this)
 
